@@ -1,0 +1,13 @@
+{
+  "itemGroup.bennetscluttermod": "Example Mod Tab",
+  "block.bennetscluttermod.example_block": "Example Block",
+  "item.bennetscluttermod.example_item": "Example Item",
+
+  "bennetscluttermod.configuration.title": "Bennets Clutter Mod Configs",
+  "bennetscluttermod.configuration.section.bennetscluttermod.common.toml": "Bennets Clutter Mod Configs",
+  "bennetscluttermod.configuration.section.bennetscluttermod.common.toml.title": "Bennets Clutter Mod Configs",
+  "bennetscluttermod.configuration.items": "Item List",
+  "bennetscluttermod.configuration.logDirtBlock": "Log Dirt Block",
+  "bennetscluttermod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "bennetscluttermod.configuration.magicNumber": "Magic Number"
+}
